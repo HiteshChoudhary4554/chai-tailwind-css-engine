@@ -1,21 +1,24 @@
 # Web-page-with-own-Chai-Tailwind
 
-A portfolio page styled with my own `chai-` utility classes, without any CSS file or library.
+A portfolio page styled with custom `chai-` utility classes, with no external CSS file or framework.
+
+**Live demo:** https://chai-tailwind-css-engine.vercel.app
 
 ## Tech stack
 
-HTML5 and vanilla JavaScript
+- HTML5
+- Vanilla JavaScript
 
 ## How it works
 
-1. `script.js` starts at `body` and visits every child element using recursion.
-2. It matches each class with a CSS property and value.
+1. `script.js` starts at `document.body` and recursively visits every child element.
+2. Each `chai-*` class maps to a CSS property and value.
 3. The value is applied as an inline style.
-4. The `class` attribute is then removed.
+4. The `class` attribute is removed after processing.
 
-Example: `chai-flex` becomes `display: flex`.
+Example: `chai-flex` becomes `style="display: flex;"`.
 
-## Some classes
+## Utility classes
 
 | Class | CSS |
 | --- | --- |
@@ -27,4 +30,5 @@ Example: `chai-flex` becomes `display: flex`.
 
 ## Run locally
 
-Download or clone the repository, then open `index.html` in your browser.
+1. Clone or download the repository.
+2. Open `index.html` in your browser.
